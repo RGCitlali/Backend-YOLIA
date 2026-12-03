@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tienda YOLIA – Banda de monitoreo y aplicación móvil</title>
+<link rel="stylesheet" href="tienda.css">
+</head>
+<body>
+<header><div class="bar">
+  <a class="marca" href="index.html"><span class="logo">Y</span><strong>YOLIA</strong></a>
+  <nav><a href="cuenta.html">Mi cuenta</a><a href="legal.html">Información legal</a></nav>
+</div></header>
+<main>
+  <h1>Banda de monitoreo y aplicación móvil</h1>
+  <p class="sub">Monitoreo de signos vitales, detección de caídas y recordatorios de medicamentos para adultos mayores. Precios en pesos mexicanos con IVA incluido.</p>
+
+  <form id="form" class="card" novalidate>
+    <h2>Tu pedido</h2>
+    <div class="radio" style="margin-bottom:14px">
+      <label><input type="radio" name="tipo" value="consumidor" checked> Compro para mi familia</label>
+      <label><input type="radio" name="tipo" value="institucion"> Compro para una institución (hospital, casa de día, asilo, residencia)</label>
+    </div>
+    <div class="fila">
+      <div><label for="bands">Bandas de monitoreo</label><input id="bands" type="number" min="0" max="200" value="1"><span class="nota" id="pBanda"></span></div>
+      <div><label for="plan">Licencia de la aplicación</label>
+        <select id="plan"><option value="mensual">Mensual</option><option value="anual">Anual</option><option value="ninguno">Sin licencia por ahora</option></select><span class="nota" id="pLic"></span></div>
+      <div id="boxLic"><label for="licenses">Licencias (una por paciente)</label><input id="licenses" type="number" min="1" max="200" value="1"></div>
+    </div>
+    <div style="margin-top:14px"><label for="email">Correo electrónico</label><input id="email" type="email" autocomplete="email" placeholder="correo@ejemplo.com"><span class="nota">Aquí recibirás tu confirmación y tu comprobante.</span></div>
+    <div class="total"><span>Total a pagar hoy</span><span id="total">$0.00</span></div>
+    <p class="nota" id="notaRenov"></p>
+    <label class="chk" style="margin-top:12px"><input id="terms" type="checkbox"><span>He leído y acepto los <a href="legal.html#terminos" target="_blank">Términos y Condiciones</a>, el <a href="legal.html#privacidad" target="_blank">Aviso de Privacidad</a> y las <a href="legal.html#politicas" target="_blank">políticas de cambios, devoluciones, cancelaciones, garantías y reembolsos</a>.</span></label>
+    <div id="msg" class="msg" role="alert"></div>
+    <p style="margin-top:14px"><button id="pagar" type="submit">Continuar al pago seguro</button></p>
+    <p class="nota">Pasarás a la página de pago de Stripe. YOLIA no recibe ni guarda los datos de tu tarjeta. Aceptamos tarjeta de crédito y débito, y OXXO en compras sin licencia.</p>
+  </form>
+</main>
+<footer>
+  Podrás cancelar tu suscripción cuando quieras desde la aplicación o desde <a href="cuenta.html">Mi cuenta</a>. Dudas: yolia_contacto@gmail.com · 487 166 3214
+</footer>
+<script src="tienda.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mi cuenta – YOLIA</title><link rel="stylesheet" href="tienda.css"></head>
+<body>
+<header><div class="bar">
+  <a class="marca" href="index.html"><span class="logo">Y</span><strong>YOLIA</strong></a>
+  <nav><a href="index.html">Tienda</a><a href="legal.html">Información legal</a><a href="#" id="salir" style="display:none">Cerrar sesión</a></nav>
+</div></header>
+<main>
+  <section id="login" class="card" style="max-width:420px">
+    <h1>Mi cuenta</h1>
+    <p class="sub">Entra con el mismo correo y contraseña de la aplicación YOLIA.</p>
+    <form id="fLogin" novalidate>
+      <label for="em">Correo electrónico</label><input id="em" type="email" autocomplete="username">
+      <label for="pw" style="margin-top:12px">Contraseña</label><input id="pw" type="password" autocomplete="current-password">
+      <p><button type="submit">Iniciar sesión</button></p>
+    </form>
+  </section>
+  <div id="msg" class="msg" role="alert"></div>
+  <section id="panel" style="display:none">
+    <div class="card"><h2>Suscripciones</h2><div id="subs"></div>
+      <p><button id="portal" class="sec" type="button">Cambiar tarjeta o ver facturas</button></p></div>
+    <div class="card"><h2>Mis pedidos</h2><div id="peds"></div></div>
+    <p class="nota">Para facturar o resolver dudas escribe a yolia_contacto@gmail.com o llama al 487 166 3214.</p>
+  </section>
+</main>
+<script src="cuenta.js"></script>
+</body></html>

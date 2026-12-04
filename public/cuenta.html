@@ -9,7 +9,7 @@
 </head>
 <body>
 <div id="site-header"></div>
-<main class="narrow">
+<main class="narrow wide">
   <section id="login" class="card" style="max-width:440px;margin:0 auto">
     <h1>Iniciar sesión</h1>
     <p class="sub">Entra con el mismo correo y contraseña de la aplicación YOLIA para ver tus pedidos y administrar tu suscripción.</p>
@@ -20,13 +20,36 @@
     </form>
   </section>
   <div id="msg" class="msg" role="alert"></div>
+
   <section id="panel" style="display:none">
-    <h1 style="margin-bottom:22px">Mi cuenta</h1>
-    <div class="card"><h2>Suscripciones</h2><div id="subs"></div>
-      <p><button id="portal" class="sec" type="button">Cambiar tarjeta o ver facturas</button></p></div>
-    <div class="card"><h2>Mis pedidos</h2><div id="peds"></div></div>
-    <p class="nota">Para facturar o resolver dudas escribe a yolia_contacto@gmail.com o llama al 487 166 3214.</p>
-    <p><a href="#" id="salir" style="display:none">Cerrar sesión</a></p>
+    <div class="acct-head">
+      <div>
+        <span class="eyebrow">Mi cuenta</span>
+        <h1>Tus pedidos y suscripciones</h1>
+      </div>
+      <a href="#" id="salir" style="display:none">Cerrar sesión</a>
+    </div>
+
+    <div class="acct-grid">
+      <div class="acct-col">
+        <section class="card">
+          <div class="acct-title"><h2>Suscripciones</h2><span class="count" id="nSubs"></span></div>
+          <div id="subs"></div>
+          <p style="margin:16px 0 0"><button id="portal" class="sec" type="button">Cambiar tarjeta o ver facturas</button></p>
+        </section>
+        <section class="card help">
+          <div class="acct-title"><h2>¿Necesitas ayuda?</h2></div>
+          <p>Para facturar o resolver dudas escríbenos o llámanos.</p>
+          <p><a href="mailto:yolia_contacto@gmail.com">yolia_contacto@gmail.com</a><br>487 166 3214</p>
+          <p><a href="legal.html#consumidores">Políticas de cambios, devoluciones y garantías</a></p>
+        </section>
+      </div>
+
+      <section class="card">
+        <div class="acct-title"><h2>Mis pedidos</h2><span class="count" id="nPeds"></span></div>
+        <div id="peds"></div>
+      </section>
+    </div>
   </section>
 </main>
 <div id="site-footer"></div>

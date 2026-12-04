@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Administración – YOLIA</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="yolia.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main class="narrow wide">
+  <section id="login" class="card" style="max-width:440px;margin:0 auto">
+    <h1>Administración</h1>
+    <p class="sub">Acceso solo para el equipo de YOLIA. Entra con tu cuenta de administrador.</p>
+    <form id="fLogin" novalidate>
+      <label for="em">Correo electrónico</label><input id="em" type="email" autocomplete="username">
+      <label for="pw" style="margin-top:14px">Contraseña</label><input id="pw" type="password" autocomplete="current-password">
+      <p><button type="submit" style="width:100%">Entrar</button></p>
+    </form>
+  </section>
+  <div id="msg" class="msg" role="alert"></div>
+
+  <section id="panel" style="display:none">
+    <div class="acct-head">
+      <div><span class="eyebrow">Administración</span><h1>Pedidos y devoluciones</h1></div>
+      <a href="#" id="salir">Cerrar sesión</a>
+    </div>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="adm-bar">
+      <div class="seg adm-tabs" id="tabs">
+        <button type="button" data-tab="pedidos" class="on">Pedidos</button>
+        <button type="button" data-tab="devoluciones">Devoluciones<small id="nDev"></small></button>
+      </div>
+      <div class="adm-filters" id="filters"></div>
+      <input id="q" type="text" placeholder="Buscar por correo o número de pedido" aria-label="Buscar">
+    </div>
+
+    <div id="lista"></div>
+  </section>
+</main>
+<div id="site-footer"></div>
+<script src="layout.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

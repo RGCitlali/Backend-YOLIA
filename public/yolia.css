@@ -420,3 +420,12 @@ input.guia { width: auto; flex: 1 1 170px; padding: 10px 12px; font-size: 14px; 
   .promo .dots-b { left: 22px; }
 }
 @media (prefers-reduced-motion: reduce) { .promo .slide, .promo .slide.on { transition: none; transform: none; } }
+
+
+/* Nosotros */
+.about { padding-top: 72px; padding-bottom: 96px; }
+.about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; }
+.about-col h2 { font-family: var(--sans); font-size: 20px; font-weight: 600; letter-spacing: 0; color: var(--blue); margin: 0 0 12px; }
+.about-col h2:not(:first-child) { margin-top: 34px; }
+.about-col p { font-size: 16.5px; line-height: 1.75; color: #3d4c66; text-align: justify; text-justify: inter-word; hyphens: auto; margin: 0 0 16px; }
+@media (max-width: 860px) { .about { padding-top: 36px; padding-bottom: 64px; } .about-grid { grid-template-columns: 1fr; gap: 34px; } }

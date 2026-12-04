@@ -32,6 +32,7 @@
         items.push(item); sub = null; ul = null; flush(); return;
       }
       if ((m = l.match(/^##\s+(.*)$/)) && l.charAt(2) === ' ') {
+        if (!item) return;
         sub = { title: m[1], nodes: [] };
         (item.subs = item.subs || []).push(sub); item.nodes.push({ sub: sub }); ul = null; flush(); return;
       }

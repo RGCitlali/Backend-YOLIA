@@ -1,11 +1,11 @@
 (function () {
   var page = (location.pathname.split('/').pop() || 'index.html').replace('.html', '') || 'index';
-  var activo = { index: 'plataforma', legal: 'legales', contrato: 'contrato', precios: 'precios', comprar: 'precios' }[page] || '';
+  var activo = { index: 'plataforma', legal: 'legales', contrato: 'contrato', precios: 'precios', comprar: 'precios', nosotros: 'nosotros' }[page] || '';
 
   var LINKS = [
     ['plataforma', 'index.html', 'Plataforma'],
     ['legales', 'legal.html', 'Aspectos legales'],
-    ['terminos', 'legal.html#terminos', 'Términos y condiciones'],
+    ['nosotros', 'nosotros.html', 'Nosotros'],
     ['contrato', 'contrato.html', 'Contrato'],
     ['precios', 'precios.html', 'Precios y planes']
   ];
@@ -29,7 +29,8 @@
     '<div><a class="brand" href="index.html"><img src="img/logo.png" alt="YOLIA"></a>' +
     '<p>Tecnología que cuida, acompaña y conecta.</p></div>' +
     '<div><h4>YOLIA</h4><a href="index.html">Plataforma</a><a href="precios.html">Precios y planes</a><a href="cuenta.html">Iniciar sesión</a></div>' +
-    '<div><h4>Información</h4><a href="legal.html#terminos">Términos y condiciones</a><a href="legal.html#privacidad">Aviso de privacidad</a>' +
+    // '<div><h4>Información</h4><a href="legal.html#terminos">Términos y condiciones</a><a href="legal.html#privacidad">Aviso de privacidad</a>' +
+    '<div><h4>Información</h4><a href="nosotros.html">Nosotros</a><a href="legal.html#terminos">Términos y condiciones</a>' +
     '<a href="legal.html#consumidores">Políticas para consumidores</a><a href="legal.html#instituciones">Políticas para instituciones</a><a href="contrato.html">Contrato institucional</a><a href="mailto:yolia_contacto@gmail.com">yolia_contacto@gmail.com</a></div>' +
     '</div><div class="copy">© 2026 YOLIA. Todos los derechos reservados. Rioverde, San Luis Potosí, México.</div>' +
     '</div></footer>';

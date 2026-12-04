@@ -2,6 +2,11 @@ const crypto = require('crypto');
 const pool = require('../config/db');
 const stripe = require('../services/stripe.service');
 const cfg = require('../config/shop');
+const mail = require('../services/mailer.service');
+const T = require('../services/mailTemplates');
+
+// Envía un correo sin esperar y sin que un fallo afecte la operación.
+const notify = (to, tpl) => { mail.send({ to, ...tpl }); };
 
 const fmt = (d) => d.toISOString().slice(0, 19).replace('T', ' ');
 const parseDb = (s) => (s ? new Date(String(s).replace(' ', 'T') + 'Z') : null);
@@ -238,10 +243,15 @@ async function refundOrder(order, amountCents, reason, key) {
 
 async function cancelSubscriptionNow(order) {
   if (!order.stripe_subscription_id) return;
+  // Se marca primero en la base para que el aviso de Stripe no genere un correo duplicado.
+  await pool.query("UPDATE shop_subscriptions SET status = 'canceled', canceled_at = UTC_TIMESTAMP() WHERE stripe_subscription_id = ?", [order.stripe_subscription_id]);
   try {
     await stripe.subscriptions.cancel(order.stripe_subscription_id);
   } catch (err) {
-    if (err.code !== 'resource_missing') throw err;
+    if (err.code !== 'resource_missing') {
+      await pool.query("UPDATE shop_subscriptions SET status = 'active', canceled_at = NULL WHERE stripe_subscription_id = ?", [order.stripe_subscription_id]);
+      throw err;
+    }
   }
 }
 
@@ -266,6 +276,7 @@ async function cancelOrder(req, res) {
     await cancelSubscriptionNow(order);
     await refundOrder(order, order.amount_total, 'cancelación antes del envío', `cancel-${order.id}`);
     await pool.query("UPDATE shop_orders SET status = 'cancelado', cancelled_at = UTC_TIMESTAMP() WHERE id = ?", [order.id]);
+    notify(order.email, T.pedidoCancelado(order, order.amount_total));
     res.json({ ok: true, message: 'Pedido cancelado. El reembolso llegará a tu método de pago en un máximo de 15 días hábiles.' });
   } catch (err) {
     console.error('[SHOP] cancel', err.message);
@@ -290,6 +301,8 @@ async function requestReturn(req, res) {
     const [open] = await pool.query("SELECT id FROM shop_returns WHERE order_id = ? AND status IN ('solicitada','aprobada')", [order.id]);
     if (open.length) return res.status(409).json({ error: 'Ya existe una solicitud abierta para este pedido' });
     await pool.query('INSERT INTO shop_returns (order_id, kind, reason) VALUES (?, ?, ?)', [order.id, kind, reason || null]);
+    notify(order.email, T.devolucionRecibida(order, kind));
+    notify(cfg.ADMIN_NOTIFY_EMAIL, T.adminDevolucion(order, kind, reason));
     res.status(201).json({
       ok: true,
       message: 'Solicitud recibida. Te escribiremos con las instrucciones de envío; el reembolso se hace en un máximo de 15 días hábiles desde que recibamos la banda.',
@@ -337,8 +350,15 @@ async function setCancelAtPeriodEnd(req, res, value) {
     if (!['active', 'trialing', 'past_due'].includes(sub.status)) {
       return res.status(409).json({ error: 'Esta suscripción ya no está activa' });
     }
-    await stripe.subscriptions.update(sub.stripe_subscription_id, { cancel_at_period_end: value });
+    // Se guarda primero en la base para que el aviso de Stripe no genere un correo duplicado.
     await pool.query('UPDATE shop_subscriptions SET cancel_at_period_end = ? WHERE id = ?', [value ? 1 : 0, sub.id]);
+    try {
+      await stripe.subscriptions.update(sub.stripe_subscription_id, { cancel_at_period_end: value });
+    } catch (err) {
+      await pool.query('UPDATE shop_subscriptions SET cancel_at_period_end = ? WHERE id = ?', [sub.cancel_at_period_end, sub.id]);
+      throw err;
+    }
+    notify(sub.email, value ? T.suscripcionCancelada(sub) : T.suscripcionReanudada(sub));
     res.json({
       ok: true,
       message: value
@@ -391,6 +411,8 @@ async function adminShip(req, res) {
     [tracking || null, Number(req.params.id)]
   );
   if (!r.affectedRows) return res.status(409).json({ error: 'El pedido no está en estado "pagado"' });
+  const [o] = await pool.query('SELECT * FROM shop_orders WHERE id = ?', [Number(req.params.id)]);
+  if (o.length) notify(o[0].email, T.pedidoEnviado(o[0]));
   res.json({ ok: true });
 }
 
@@ -400,6 +422,8 @@ async function adminDeliver(req, res) {
     [Number(req.params.id)]
   );
   if (!r.affectedRows) return res.status(409).json({ error: 'El pedido no se puede marcar como entregado' });
+  const [o] = await pool.query('SELECT * FROM shop_orders WHERE id = ?', [Number(req.params.id)]);
+  if (o.length) notify(o[0].email, T.pedidoEntregado(o[0], returnOptions(o[0])));
   res.json({ ok: true });
 }
 
@@ -425,10 +449,12 @@ async function adminResolveReturn(req, res) {
 
     if (resolution === 'rechazar') {
       await pool.query("UPDATE shop_returns SET status = 'rechazada', admin_note = ?, resolved_at = UTC_TIMESTAMP() WHERE id = ?", [adminNote, ret.id]);
+      notify(order.email, T.devolucionResuelta(order, 'rechazar', 0, adminNote));
       return res.json({ ok: true });
     }
     if (resolution === 'reposicion') {
       await pool.query("UPDATE shop_returns SET status = 'aprobada', admin_note = ?, resolved_at = UTC_TIMESTAMP() WHERE id = ?", [adminNote, ret.id]);
+      notify(order.email, T.devolucionResuelta(order, 'reposicion', 0, adminNote));
       return res.json({ ok: true, message: 'Reposición aprobada: envía la banda nueva y registra el envío.' });
     }
     if (resolution !== 'reembolso') return res.status(400).json({ error: 'resolution debe ser reembolso, reposicion o rechazar' });
@@ -445,6 +471,7 @@ async function adminResolveReturn(req, res) {
       "UPDATE shop_returns SET status = 'reembolsada', refund_amount = ?, stripe_refund_id = ?, admin_note = ?, resolved_at = UTC_TIMESTAMP() WHERE id = ?",
       [refund.amount, refund.id, adminNote, ret.id]
     );
+    notify(order.email, T.devolucionResuelta(order, 'reembolso', refund.amount, adminNote));
     res.json({ ok: true, refundedCents: refund.amount });
   } catch (err) {
     console.error('[SHOP] resolve', err.message);
@@ -467,7 +494,16 @@ async function adminRefund(req, res) {
   }
 }
 
+// Prueba de correo: POST /shop/admin/test-email {"to":"correo@ejemplo.com"}
+async function adminTestEmail(req, res) {
+  const to = String((req.body || {}).to || '').trim().toLowerCase();
+  if (!emailOk(to)) return res.status(400).json({ error: 'Escribe un correo válido en "to"' });
+  const r = await mail.send({ to, ...T.prueba() });
+  res.status(r.ok ? 200 : 502).json({ ...r, proveedor: mail.PROVIDER || 'simulado (MAIL_PROVIDER vacío)' });
+}
+
 module.exports = {
+  adminTestEmail,
   catalog, createCheckout, checkoutStatus, listOrders, cancelOrder, requestReturn,
   billingStatus, cancelSubscription, resumeSubscription, billingPortal,
   adminOrders, adminShip, adminDeliver, adminReturns, adminResolveReturn, adminRefund,

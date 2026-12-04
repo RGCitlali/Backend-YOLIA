@@ -23,3 +23,5 @@ module.exports = {
     .map((s) => s.trim().toLowerCase())
     .filter(Boolean),
 };
+module.exports.ADMIN_NOTIFY_EMAIL =
+  process.env.ADMIN_NOTIFY_EMAIL || module.exports.ADMIN_EMAILS[0] || process.env.MAIL_FROM_EMAIL || 'yolia_contacto@gmail.com';

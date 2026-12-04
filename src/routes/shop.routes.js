@@ -26,5 +26,6 @@ router.patch('/shop/admin/orders/:id/deliver', wrap(c.adminDeliver));
 router.post('/shop/admin/orders/:id/refund', wrap(c.adminRefund));
 router.get('/shop/admin/returns', wrap(c.adminReturns));
 router.post('/shop/admin/returns/:id/resolve', wrap(c.adminResolveReturn));
+router.post('/shop/admin/test-email', wrap(c.adminTestEmail));
 
 module.exports = router;

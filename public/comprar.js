@@ -56,9 +56,17 @@
 
     document.querySelectorAll('#segTipo button').forEach(function (b) { b.classList.toggle('on', b.dataset.tipo === S.tipo); });
     document.querySelectorAll('#segPlan button').forEach(function (b) { b.classList.toggle('on', b.dataset.plan === S.plan); });
-    $('hintTipo').textContent = S.tipo === 'institucion'
-      ? 'Podrás capturar los datos fiscales de la institución en la página de pago. Devolución de bandas sin uso hasta 15 días después de la entrega.'
-      : 'Tienes 5 días hábiles después de la entrega para arrepentirte de la compra, y 7 días si llega con algún defecto.';
+    var inst = S.tipo === 'institucion';
+    $('hintTipo').textContent = inst
+      ? 'Podrás capturar los datos fiscales de la institución en la página de pago.'
+      : 'Compra para uso personal, con los derechos que te da la Ley Federal de Protección al Consumidor.';
+    $('lPol').setAttribute('href', inst ? 'legal.html#instituciones' : 'legal.html#consumidores');
+    $('lPol').textContent = inst ? 'políticas para instituciones (cambios, devoluciones, cancelaciones, garantías y reembolsos)' : 'políticas de cambios, devoluciones, cancelaciones, garantías y reembolsos';
+    var R = inst
+      ? ['Cancelas sin costo antes del envío, con reembolso total.', 'Puedes devolver bandas sin uso en 15 días naturales (cargo por reposición del 15 %).', 'Si llega con defecto, avisas en 7 días naturales y la reponemos o te devolvemos el precio.', 'Garantía de 12 meses contra defectos de fabricación.']
+      : ['Cancelas sin costo antes del envío, con reembolso total.', 'Tienes 5 días hábiles después de la entrega para arrepentirte de la compra.', 'Si llega con defecto, avisas en 7 días naturales y la reponemos o te devolvemos el precio.', 'Garantía de 12 meses contra defectos de fabricación.'];
+    var ul = $('resumenPol'); ul.textContent = '';
+    R.forEach(function (t) { var li = document.createElement('li'); li.textContent = '✓ ' + t; ul.appendChild(li); });
 
     $('bands').value = S.bands;
     $('licenses').value = S.lic;
@@ -78,8 +86,13 @@
     $('notaRenov').textContent = conLic
       ? 'El plan premium se renueva solo cada ' + (S.plan === 'mensual' ? 'mes' : 'año') + ' por ' + money(totalLic) + '. Te avisaremos por correo antes de cada renovación y puedes cancelar cuando quieras.'
       : '';
-    $('pagar').disabled = (!S.bands && !conLic);
+    var acepta = $('terms').checked, hayItems = !(!S.bands && !conLic);
+    $('pagar').disabled = !(hayItems && acepta);
+    $('accept').classList.toggle('ok', acepta);
+    var falta = !hayItems ? 'Elige al menos una banda o una licencia.' : (!acepta ? 'Marca la casilla de aceptación para continuar.' : '');
+    $('need').textContent = falta; $('need').style.display = falta ? '' : 'none';
   }
+  $('terms').addEventListener('change', function () { if (cat) render(); else $('pagar').disabled = true; });
 
   document.querySelectorAll('#segTipo button').forEach(function (b) {
     b.addEventListener('click', function () { S.tipo = b.dataset.tipo; render(); });
@@ -116,7 +129,7 @@
     var conLic = S.plan !== 'ninguno', lic = conLic ? S.lic : 0;
     if (!S.bands && !lic) return msg('Elige al menos una banda o una licencia.');
     if (!token && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('email').value.trim())) return msg('Escribe un correo electrónico válido.');
-    if (!$('terms').checked) return msg('Para continuar, acepta los términos, el aviso de privacidad y las políticas.');
+    if (!$('terms').checked) { $('pagar').disabled = true; return msg('Para continuar, acepta los términos, el aviso de privacidad y las políticas.'); }
     var btn = $('pagar'); btn.disabled = true; btn.textContent = 'Abriendo pago seguro…';
     var headers = { 'Content-Type': 'application/json' };
     if (token) headers.Authorization = 'Bearer ' + token;

@@ -15,6 +15,11 @@
     <span class="eyebrow" id="eyebrow">Compra segura</span>
     <h1 id="titulo">Banda de monitoreo YOLIA</h1>
     <p id="intro"></p>
+    <ol class="steps" aria-label="Pasos de la compra">
+      <li class="on"><i>1</i>Elige tu pedido</li>
+      <li class="on"><i>2</i>Tus datos y aceptación</li>
+      <li><i>3</i>Pago seguro</li>
+    </ol>
   </div>
 
   <form class="wrap co" id="form" novalidate>
@@ -66,7 +71,15 @@
           <p class="hint">Aquí recibirás tu confirmación y tus avisos.</p>
         </div>
         <p class="hint" id="cuentaNota" style="display:none;margin-top:0">Comprarás con tu cuenta YOLIA y los avisos llegarán a su correo.</p>
-        <label class="chk" style="margin-top:18px"><input id="terms" type="checkbox"><span>Acepto los <a href="legal.html#terminos" target="_blank">términos y condiciones</a>, el <a href="legal.html#privacidad" target="_blank">aviso de privacidad</a> y las <a href="legal.html#politicas" target="_blank">políticas de cambios, devoluciones y reembolsos</a>.</span></label>
+      </section>
+
+      <section class="block">
+        <h2>Aceptación</h2>
+        <div class="accept" id="accept">
+          <label class="chk"><input id="terms" type="checkbox"><span>He leído y acepto los <a id="lTerm" href="legal.html#terminos" target="_blank" rel="noopener">términos y condiciones</a>, el <a id="lPriv" href="legal.html#privacidad" target="_blank" rel="noopener">aviso de privacidad</a> y las <a id="lPol" href="legal.html#consumidores" target="_blank" rel="noopener">políticas de cambios, devoluciones, cancelaciones, garantías y reembolsos</a>.</span></label>
+          <ul id="resumenPol"></ul>
+        </div>
+        <p class="hint" style="margin-top:10px">Es obligatorio aceptar para poder continuar con el pago. Guardamos la fecha y la versión de los términos que aceptas.</p>
       </section>
     </div>
 
@@ -76,7 +89,8 @@
       <div class="stotal"><span>Total hoy</span><span id="total">$0</span></div>
       <p class="note" id="notaRenov"></p>
       <div id="msg" class="msg" role="alert"></div>
-      <button class="btn-dark" id="pagar" type="submit">Continuar al pago seguro</button>
+      <button class="btn-dark" id="pagar" type="submit" disabled>Continuar al pago seguro</button>
+      <p class="need" id="need">Marca la casilla de aceptación para continuar.</p>
       <div class="secure">
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>
         <span>Pagas en la página segura de Stripe con tarjeta de crédito o débito. YOLIA no recibe ni guarda los datos de tu tarjeta.</span>

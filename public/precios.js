@@ -8,7 +8,11 @@
     var map = { band: c.bandCents, monthly: c.monthlyCents };
     document.querySelectorAll('[data-price]').forEach(function (e) {
       var v = map[e.getAttribute('data-price')];
-      if (v) e.textContent = money(v);
+      if (v) {
+        var t = money(v), cur = document.createElement('span');
+        cur.className = 'cur'; cur.textContent = '$';
+        e.textContent = ''; e.appendChild(cur); e.appendChild(document.createTextNode(t.replace(/^\$/, '')));
+      }
     });
     var a = document.querySelector('[data-annual]');
     if (a && c.annualCents) a.textContent = 'o ' + money(c.annualCents) + ' al año';

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comprar – YOLIA</title>
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="yolia.css">
+</head>
+<body>
+<div id="site-header"></div>
+
+<main>
+  <div class="wrap co-head">
+    <span class="eyebrow" id="eyebrow">Compra segura</span>
+    <h1 id="titulo">Banda de monitoreo YOLIA</h1>
+    <p id="intro"></p>
+  </div>
+
+  <form class="wrap co" id="form" novalidate>
+    <div>
+      <section class="block">
+        <h2>¿Para quién es?</h2>
+        <div class="seg" id="segTipo">
+          <button type="button" data-tipo="consumidor">Para mi familia</button>
+          <button type="button" data-tipo="institucion">Para una institución</button>
+        </div>
+        <p class="hint" id="hintTipo"></p>
+      </section>
+
+      <section class="block">
+        <h2>Tu pedido</h2>
+        <div class="item">
+          <div><b>Banda de monitoreo</b><span id="pBanda"></span></div>
+          <div class="stepper">
+            <button type="button" data-step="bands" data-dir="-1" aria-label="Quitar una banda">−</button>
+            <input id="bands" type="number" min="0" inputmode="numeric" aria-label="Cantidad de bandas">
+            <button type="button" data-step="bands" data-dir="1" aria-label="Agregar una banda">+</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Plan premium de la aplicación</h2>
+        <div class="seg" id="segPlan">
+          <button type="button" data-plan="ninguno">Sin plan</button>
+          <button type="button" data-plan="mensual">Mensual</button>
+          <button type="button" data-plan="anual">Anual<small id="ahorro"></small></button>
+        </div>
+        <div class="item" id="boxLic">
+          <div><b>Licencias</b><span id="pLic"></span></div>
+          <div class="stepper">
+            <button type="button" data-step="licenses" data-dir="-1" aria-label="Quitar una licencia">−</button>
+            <input id="licenses" type="number" min="1" inputmode="numeric" aria-label="Cantidad de licencias">
+            <button type="button" data-step="licenses" data-dir="1" aria-label="Agregar una licencia">+</button>
+          </div>
+        </div>
+        <p class="hint" id="hintLic">Una licencia por paciente. La aplicación básica es gratuita.</p>
+      </section>
+
+      <section class="block">
+        <h2>Tus datos</h2>
+        <div id="boxEmail">
+          <label for="email">Correo electrónico</label>
+          <input id="email" type="email" autocomplete="email" placeholder="correo@ejemplo.com">
+          <p class="hint">Aquí recibirás tu confirmación y tus avisos.</p>
+        </div>
+        <p class="hint" id="cuentaNota" style="display:none;margin-top:0">Comprarás con tu cuenta YOLIA y los avisos llegarán a su correo.</p>
+        <label class="chk" style="margin-top:18px"><input id="terms" type="checkbox"><span>Acepto los <a href="legal.html#terminos" target="_blank">términos y condiciones</a>, el <a href="legal.html#privacidad" target="_blank">aviso de privacidad</a> y las <a href="legal.html#politicas" target="_blank">políticas de cambios, devoluciones y reembolsos</a>.</span></label>
+      </section>
+    </div>
+
+    <aside class="summary" aria-live="polite">
+      <h2>Resumen</h2>
+      <div id="lineas"></div>
+      <div class="stotal"><span>Total hoy</span><span id="total">$0</span></div>
+      <p class="note" id="notaRenov"></p>
+      <div id="msg" class="msg" role="alert"></div>
+      <button class="btn-dark" id="pagar" type="submit">Continuar al pago seguro</button>
+      <div class="secure">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>
+        <span>Pagas en la página segura de Stripe con tarjeta de crédito o débito. YOLIA no recibe ni guarda los datos de tu tarjeta.</span>
+      </div>
+      <p class="note" id="empresaNota" style="display:none">¿Necesitas precio por volumen o una cotización formal? Escríbenos a <a href="mailto:yolia_contacto@gmail.com">yolia_contacto@gmail.com</a>.</p>
+    </aside>
+  </form>
+</main>
+
+<div id="site-footer"></div>
+<script src="layout.js"></script>
+<script src="comprar.js"></script>
+</body>
+</html>

@@ -3,42 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tienda YOLIA – Banda de monitoreo y aplicación móvil</title>
-<link rel="stylesheet" href="tienda.css">
+<title>YOLIA – Sistema integral para la salud del adulto mayor</title>
+<meta name="description" content="Banda de monitoreo y aplicación móvil que cuidan, acompañan y conectan a las personas mayores con sus familias y médicos.">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="yolia.css">
 </head>
 <body>
-<header><div class="bar">
-  <a class="marca" href="index.html"><span class="logo">Y</span><strong>YOLIA</strong></a>
-  <nav><a href="cuenta.html">Mi cuenta</a><a href="legal.html">Información legal</a></nav>
-</div></header>
-<main>
-  <h1>Banda de monitoreo y aplicación móvil</h1>
-  <p class="sub">Monitoreo de signos vitales, detección de caídas y recordatorios de medicamentos para adultos mayores. Precios en pesos mexicanos con IVA incluido.</p>
+<div id="site-header"></div>
 
-  <form id="form" class="card" novalidate>
-    <h2>Tu pedido</h2>
-    <div class="radio" style="margin-bottom:14px">
-      <label><input type="radio" name="tipo" value="consumidor" checked> Compro para mi familia</label>
-      <label><input type="radio" name="tipo" value="institucion"> Compro para una institución (hospital, casa de día, asilo, residencia)</label>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Sistema integral para la <em>salud del adulto mayor</em></h1>
+        <p class="lead">Yolia es tecnología que cuida, acompaña y conecta</p>
+        <div class="cta-row">
+          <a class="btn-dark" href="precios.html">Pruébalo gratis</a>
+          <a class="link-dl" href="descargas/yolia.apk" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/></svg>
+            Descargar app para Android
+          </a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="frame"><img src="img/mamamaria.png" alt="Adulta mayor usando la banda de monitoreo YOLIA"></div>
+        <div class="chip c1"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></span><span>Frecuencia cardiaca<b>72 lpm</b></span></div>
+        <div class="chip c2"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></span><span>Tu familia recibe<b>alertas al instante</b></span></div>
+      </div>
     </div>
-    <div class="fila">
-      <div><label for="bands">Bandas de monitoreo</label><input id="bands" type="number" min="0" max="200" value="1"><span class="nota" id="pBanda"></span></div>
-      <div><label for="plan">Licencia de la aplicación</label>
-        <select id="plan"><option value="mensual">Mensual</option><option value="anual">Anual</option><option value="ninguno">Sin licencia por ahora</option></select><span class="nota" id="pLic"></span></div>
-      <div id="boxLic"><label for="licenses">Licencias (una por paciente)</label><input id="licenses" type="number" min="1" max="200" value="1"></div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap strip-grid">
+      <div class="marquee" aria-label="Funciones de YOLIA">
+        <div class="track" id="track">
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/><path d="M6 12.5h3l1.5-2.5 2.5 5 1.6-2.5H18"/></svg></div><span>Frecuencia cardiaca</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 17a8.5 8.5 0 1 1 15 0"/><path d="M12 15l3.6-4.4"/><circle cx="12" cy="15.2" r="1.1"/></svg></div><span>Presión arterial</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></svg></div><span>Temperatura</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.2 6 10.5a6 6 0 0 1-12 0C6 9.2 12 3 12 3z"/><path d="M9.5 14a2.6 2.6 0 0 0 2.5 2.4"/></svg></div><span>Oxigenación</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4"/><path d="M12 17.2h.01"/></svg></div><span>Alertas de caída</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="13.5" cy="4.5" r="1.8"/><path d="M10 21l2.4-6-2.2-2.4 1.2-5 3.8 2.6 3 .8"/><path d="M7.5 12.8l2.6-4"/><path d="M12.4 15l3.8 2.2"/></svg></div><span>Análisis de marcha</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M8.6 8.6l6.8 6.8"/></svg></div><span>Medicamentos</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg></div><span>Estudios médicos</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.2"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></div><span>Citas médicas</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.1-4.2A8 8 0 1 1 21 12z"/><path d="M9 11.5h.01M12 11.5h.01M15 11.5h.01"/></svg></div><span>Asistente conversacional</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.4"/><path d="M17.2 14.4a5 5 0 0 1 4.3 5.1"/></svg></div><span>Familia y cuidadores</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7.5c-2.2-2-6-1.4-6 3 0 4 3 9 6 9s6-5 6-9c0-4.4-3.8-5-6-3z"/><path d="M12 7.5c0-2 1-3.6 3-4.5"/></svg></div><span>Registro de alimentos</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></svg></div><span>Alertas en tiempo real</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-5M12 16V8M16 16v-3"/></svg></div><span>Analítica avanzada</span></div>
+          <div class="ico"><div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.2 8.5-7 10-3.8-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></div><span>Datos protegidos</span></div>
+        </div>
+      </div>
+      <p class="phrase">Conectando a familiares y médicos para brindar <em>tranquilidad</em> y atención oportuna.</p>
     </div>
-    <div style="margin-top:14px"><label for="email">Correo electrónico</label><input id="email" type="email" autocomplete="email" placeholder="correo@ejemplo.com"><span class="nota">Aquí recibirás tu confirmación y tu comprobante.</span></div>
-    <div class="total"><span>Total a pagar hoy</span><span id="total">$0.00</span></div>
-    <p class="nota" id="notaRenov"></p>
-    <label class="chk" style="margin-top:12px"><input id="terms" type="checkbox"><span>He leído y acepto los <a href="legal.html#terminos" target="_blank">Términos y Condiciones</a>, el <a href="legal.html#privacidad" target="_blank">Aviso de Privacidad</a> y las <a href="legal.html#politicas" target="_blank">políticas de cambios, devoluciones, cancelaciones, garantías y reembolsos</a>.</span></label>
-    <div id="msg" class="msg" role="alert"></div>
-    <p style="margin-top:14px"><button id="pagar" type="submit">Continuar al pago seguro</button></p>
-    <p class="nota">Pasarás a la página de pago de Stripe. YOLIA no recibe ni guarda los datos de tu tarjeta. Aceptamos tarjeta de crédito y débito, y OXXO en compras sin licencia.</p>
-  </form>
+  </section>
 </main>
-<footer>
-  Podrás cancelar tu suscripción cuando quieras desde la aplicación o desde <a href="cuenta.html">Mi cuenta</a>. Dudas: yolia_contacto@gmail.com · 487 166 3214
-</footer>
-<script src="tienda.js"></script>
+
+<div id="site-footer"></div>
+<script src="layout.js"></script>
+<script src="home.js"></script>
 </body>
 </html>

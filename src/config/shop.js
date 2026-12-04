@@ -5,11 +5,11 @@ const cents = (v, d) => (Number.isFinite(Number(v)) && Number(v) > 0 ? Math.roun
 module.exports = {
   CURRENCY: 'mxn',
   // Cambia esta versión cada vez que modifiques términos, privacidad o políticas.
-  TERMS_VERSION: process.env.TERMS_VERSION || '2026-12-01',
+  TERMS_VERSION: process.env.TERMS_VERSION || '2026-12-03',
   PUBLIC_URL: (process.env.PUBLIC_URL || 'https://backend-yolia-production.up.railway.app').replace(/\/$/, ''),
   // Precios finales en centavos de peso, con IVA incluido.
   PRICES: {
-    band: cents(process.env.BAND_PRICE_CENTS, 400000),
+    band: cents(process.env.BAND_PRICE_CENTS, 399900),
     monthly: cents(process.env.LICENSE_MONTHLY_CENTS, 13900),
     annual: cents(process.env.LICENSE_ANNUAL_CENTS, 150000),
   },

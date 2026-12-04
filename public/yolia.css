@@ -66,7 +66,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .link-dl { display: inline-flex; align-items: center; gap: 8px; color: var(--navy); font-weight: 600; font-size: 15px; text-decoration: none; border-bottom: 1.5px solid transparent; padding-bottom: 2px; }
 .link-dl:hover { border-bottom-color: var(--navy); }
 .link-dl svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.hero-media { position: relative; }
+/* .hero-media { position: relative; }
 .frame { border-radius: 30px; overflow: hidden; aspect-ratio: 5 / 4.25; background: #bfdbf7; box-shadow: 0 34px 60px -26px rgba(10, 35, 66, .4); }
 .frame img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
 .chips { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
@@ -86,7 +86,29 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .chip .dot svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 @keyframes chipIn { from { opacity: 0; transform: translateY(14px) scale(calc(var(--s) * .94)); } to { opacity: 1; transform: translateY(0) scale(var(--s)); } }
 @keyframes chipOut { from { opacity: 1; transform: translateY(0) scale(var(--s)); } to { opacity: 0; transform: translateY(-8px) scale(calc(var(--s) * .97)); } }
-@keyframes chipShake { 0%, 100% { translate: 0 0; rotate: 0deg; } 15% { translate: 1.4px 0; rotate: .5deg; } 30% { translate: -1.2px .4px; rotate: -.45deg; } 45% { translate: 1px -.4px; rotate: .35deg; } 60% { translate: -.8px 0; rotate: -.3deg; } 80% { translate: .4px 0; rotate: .15deg; } }
+@keyframes chipShake { 0%, 100% { translate: 0 0; rotate: 0deg; } 15% { translate: 1.4px 0; rotate: .5deg; } 30% { translate: -1.2px .4px; rotate: -.45deg; } 45% { translate: 1px -.4px; rotate: .35deg; } 60% { translate: -.8px 0; rotate: -.3deg; } 80% { translate: .4px 0; rotate: .15deg; } } */
+
+
+.hero-media { position: relative; --out: min(60px, calc(max(0px, (100vw - 1200px) / 2) + 18px)); }
+.hero-media::before { content: ''; position: absolute; width: 46%; aspect-ratio: 1; right: -9%; top: -11%; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #b9d8f7, #9cc6f1); opacity: .75; }
+.hero-media::after { content: ''; position: absolute; width: 38%; aspect-ratio: 1.15; left: -7%; bottom: -9%; border-radius: 42% 58% 55% 45% / 50% 45% 55% 50%; background: linear-gradient(135deg, #ffffff, #d3e6fa); opacity: .85; }
+.frame { position: relative; z-index: 1; border-radius: 150px 40px 40px 40px; overflow: hidden; aspect-ratio: 5 / 4.25; background: #bfdbf7; box-shadow: 0 34px 60px -26px rgba(10, 35, 66, .4); }
+.frame img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+.chips { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+.chip { --s: 1; position: absolute; display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 16px; padding: 11px 15px; box-shadow: 0 16px 34px -12px rgba(10, 35, 66, .38); font-size: 13px; line-height: 1.3; color: var(--muted); pointer-events: auto; cursor: pointer; opacity: 0; will-change: transform, opacity, filter; animation: chipIn 1s cubic-bezier(.22, 1, .36, 1) forwards, chipFloat 6s ease-in-out infinite; }
+.chip.bye { animation: chipOut 1s cubic-bezier(.4, 0, .6, 1) forwards, chipFloat 6s ease-in-out infinite; }
+.chip.z-l { transform-origin: left center; left: calc(-1 * var(--out)); }
+.chip.z-r { transform-origin: right center; right: calc(-1 * var(--out)); }
+.chip.v-t { top: 5%; }
+.chip.v-m { top: 41%; }
+.chip.v-b { bottom: 6%; }
+.chip.still { opacity: 1; transform: scale(var(--s)); animation: none; }
+.chip b { display: block; font-size: 15px; color: var(--navy); }
+.chip .dot { width: 36px; height: 36px; border-radius: 11px; background: var(--sky-100); color: var(--blue); display: grid; place-items: center; flex: none; }
+.chip .dot svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@keyframes chipIn { from { opacity: 0; transform: translateY(18px) scale(calc(var(--s) * .9)); filter: blur(6px); } to { opacity: 1; transform: translateY(0) scale(var(--s)); filter: blur(0); } }
+@keyframes chipOut { from { opacity: 1; transform: translateY(0) scale(var(--s)); filter: blur(0); } to { opacity: 0; transform: translateY(-12px) scale(calc(var(--s) * .95)); filter: blur(5px); } }
+@keyframes chipFloat { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
 
 .strip { padding: 64px 0 72px; }
 .strip-grid { display: grid; grid-template-columns: 1.7fr 1fr; gap: 0; align-items: center; }
@@ -210,8 +232,11 @@ summary { cursor: pointer; color: var(--blue-dark); font-size: 14.5px; font-weig
   .hero { padding: 48px 0 64px; border-radius: 0 0 36px 36px; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .hero .lead { max-width: none; }
-  .chip.z-tl, .chip.z-ml, .chip.z-bl { left: 10px; }
-  .chip.z-tr, .chip.z-mr, .chip.z-br { right: 10px; }
+  /* .chip.z-tl, .chip.z-ml, .chip.z-bl { left: 10px; } */
+  /* .chip.z-tr, .chip.z-mr, .chip.z-br { right: 10px; } */
+  .hero-media { --out: -8px; }
+  .hero-media::before, .hero-media::after { display: none; }
+  .frame { border-radius: 90px 30px 30px 30px; }
   .strip-grid { grid-template-columns: 1fr; gap: 28px; }
   .phrase { order: -1; padding-left: 0; margin-left: 0; border-left: 0; }
   .co { grid-template-columns: 1fr; gap: 8px; }
@@ -288,8 +313,8 @@ button.ac-btn:hover { background: var(--sky-50); transform: none; }
 .accept { margin-top: 20px; padding: 16px 18px; border: 1.5px solid var(--line); border-radius: 14px; background: var(--sky-50); }
 .accept.ok { border-color: #b7d9c6; background: #f1f9f4; }
 .accept .chk { color: var(--text); font-size: 14.5px; }
-.accept ul { margin: 12px 0 0 30px; padding: 0; list-style: none; font-size: 13.5px; }
-.accept li { margin: 3px 0; }
+/* .accept ul { margin: 12px 0 0 30px; padding: 0; list-style: none; font-size: 13.5px; } */
+/* .accept li { margin: 3px 0; } */
 .need { font-size: 13px; color: var(--muted); margin: 10px 0 0; text-align: center; }
 
 .steps { display: flex; justify-content: flex-start; gap: 10px; list-style: none; margin: 26px 0 0; padding: 0; flex-wrap: wrap; font-size: 13.5px; color: var(--muted); }
@@ -297,3 +322,21 @@ button.ac-btn:hover { background: var(--sky-50); transform: none; }
 .steps i { width: 24px; height: 24px; border-radius: 50%; background: var(--sky-100); color: var(--blue-dark); font: 600 12.5px var(--sans); display: grid; place-items: center; }
 .steps li.on { color: var(--navy); font-weight: 500; }
 .steps li.on i { background: var(--navy); color: #fff; }
+
+
+/* Aplicación móvil (mockup) */
+.showcase { padding: 0 0 96px; }
+.mock-panel { background: linear-gradient(160deg, var(--sky-50) 0%, var(--sky-100) 100%); border: 1px solid var(--line); border-radius: 44px; padding: 56px 40px 48px; text-align: center; overflow: hidden; }
+.mock-panel img { display: block; width: min(100%, 940px); height: auto; margin: 0 auto; mix-blend-mode: multiply; }
+@media (max-width: 960px) { .showcase { padding-bottom: 64px; } .mock-panel { border-radius: 28px; padding: 32px 14px 28px; } }
+
+/* Pantalla de pago confirmado */
+.card.done { max-width: 680px; margin: 0 auto; padding: 44px 44px 40px; text-align: center; }
+.done .okico { width: 64px; height: 64px; border-radius: 50%; background: var(--sky-100); color: var(--blue); display: grid; place-items: center; margin: 0 auto 22px; }
+.done .okico svg { width: 30px; height: 30px; stroke: currentColor; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+main.narrow .done h1 { font-size: clamp(32px, 4vw, 42px); margin-bottom: 20px; }
+.done p { font-size: 16.5px; line-height: 1.75; color: #3d4c66; text-align: justify; text-justify: inter-word; hyphens: auto; margin: 0 0 14px; }
+.done a:not(.btn-dark) { color: var(--blue); font-weight: 500; }
+.done .btn-dark { margin-top: 18px; }
+.done .btn-dark svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 640px) { .card.done { padding: 32px 22px 28px; } .done p { font-size: 16px; } }

@@ -33,17 +33,17 @@
     ['drop', 'Oxigenación', '97 %'],
     ['temp', 'Temperatura', '36.6 °C']
   ];
-  var ZONES = ['tl', 'mr', 'bl', 'tr', 'ml', 'br'];
-  var SIZES = [1, 1.06, 1.12, 1.17];
-  var LIFE = 5600;       // cuánto dura cada aviso en pantalla (ms)
-  var active = [];
-  var lastMsg = [], lastZone = null, timer = null;
+  var SIZES = [0.86, 0.94, 1, 1.1, 1.2];
+  var VERT = ['t', 'm', 'b'];
+  var LIFE = 5600;      // tiempo total de cada aviso (ms), incluida su entrada y su salida
+  var GAP = 2800;       // cada cuántos ms nace un aviso nuevo (siempre alternando de lado)
+  var active = [], lastMsg = [], side = Math.random() < 0.5 ? 'l' : 'r';
 
   function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
 
-  function make(msg, zone, size) {
+  function make(msg, s, v, size) {
     var el = document.createElement('div');
-    el.className = 'chip z-' + zone;
+    el.className = 'chip z-' + s + ' v-' + v;
     el.style.setProperty('--s', size);
     el.innerHTML = '<span class="dot"><svg viewBox="0 0 24 24">' + I[msg[0]] + '</svg></span><span>' + msg[1] + '<b>' + msg[2] + '</b></span>';
     return el;
@@ -51,8 +51,8 @@
 
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce) {            // sin animación: dos avisos fijos
-    [[MSG[0], 'bl'], [MSG[1], 'tr']].forEach(function (x) {
-      var e = make(x[0], x[1], 1); e.className += ' still'; box.appendChild(e);
+    [[MSG[0], 'l', 'b'], [MSG[1], 'r', 't']].forEach(function (x) {
+      var e = make(x[0], x[1], x[2], 1); e.className += ' still'; box.appendChild(e);
     });
     return;
   }
@@ -63,35 +63,32 @@
     setTimeout(function () {
       if (c.el.parentNode) c.el.parentNode.removeChild(c.el);
       active = active.filter(function (x) { return x !== c; });
-    }, 650);
+    }, 1050);
   }
 
   function aparecer() {
-    var usadas = active.map(function (c) { return c.zone; });
-    var zonas = ZONES.filter(function (z) { return usadas.indexOf(z) < 0 && z !== lastZone; });
+    // Un solo aviso por lado: el nuevo nace en el lado contrario al último,
+    // y si en ese lado aún se está despidiendo uno, toma otra altura.
+    side = side === 'l' ? 'r' : 'l';
+    var ocupadas = active.filter(function (c) { return c.side === side; }).map(function (c) { return c.v; });
+    var alturas = VERT.filter(function (v) { return ocupadas.indexOf(v) < 0; });
+    var v = pick(alturas.length ? alturas : VERT);
     var msgs = MSG.filter(function (m) { return lastMsg.indexOf(m) < 0 && !active.some(function (c) { return c.msg === m; }); });
-    if (!zonas.length || !msgs.length) return;
-    var zone = pick(zonas), msg = pick(msgs);
-    lastZone = zone; lastMsg.push(msg); if (lastMsg.length > 5) lastMsg.shift();
-    var el = make(msg, zone, pick(SIZES));
-    var c = { el: el, zone: zone, msg: msg, gone: false };
-    el.addEventListener('click', function () { quitar(c); });
-    box.appendChild(el);
+    var msg = pick(msgs.length ? msgs : MSG);
+    lastMsg.push(msg); if (lastMsg.length > 6) lastMsg.shift();
+    var c = { el: make(msg, side, v, pick(SIZES)), side: side, v: v, msg: msg, gone: false };
+    c.el.addEventListener('click', function () { quitar(c); });
+    box.appendChild(c.el);
     active.push(c);
-    setTimeout(function () { quitar(c); }, LIFE + Math.random() * 900);
+    setTimeout(function () { quitar(c); }, LIFE - 1000);
   }
 
-  // Siempre hay 2 avisos; de vez en cuando aparece un tercero (nunca más).
+  // Ritmo constante: siempre hay dos; el tercero empieza a aparecer mientras el más viejo se desvanece.
   function ciclo() {
-    var vivos = active.filter(function (c) { return !c.gone; }).length;
-    if (!document.hidden) {
-      if (vivos < 2) aparecer();
-      else if (vivos < 3 && Math.random() < 0.25) aparecer();
-    }
-    timer = setTimeout(ciclo, 1500 + Math.random() * 1200);
+    if (!document.hidden) aparecer();
+    setTimeout(ciclo, GAP);
   }
-
-  setTimeout(aparecer, 500);
-  setTimeout(aparecer, 1900);
-  timer = setTimeout(ciclo, 3200);
+  aparecer();
+  setTimeout(aparecer, GAP / 2 + 300);
+  setTimeout(ciclo, GAP + GAP / 2 + 300);
 })();

@@ -35,7 +35,7 @@
   $('eyebrow').textContent = P.eyebrow;
   $('titulo').textContent = P.titulo;
   $('intro').textContent = P.intro;
-  if (token) { $('boxEmail').style.display = 'none'; $('cuentaNota').style.display = ''; }
+  if (token) $('blkDatos').style.display = 'none';
   if (clave === 'empresa') $('empresaNota').style.display = '';
 
   function msg(t) { var m = $('msg'); m.textContent = t || ''; m.className = 'msg' + (t ? ' err' : ''); }
@@ -61,12 +61,7 @@
       ? 'Podrás capturar los datos fiscales de la institución en la página de pago.'
       : 'Compra para uso personal, con los derechos que te da la Ley Federal de Protección al Consumidor.';
     $('lPol').setAttribute('href', inst ? 'legal.html#instituciones' : 'legal.html#consumidores');
-    $('lPol').textContent = inst ? 'políticas para instituciones (cambios, devoluciones, cancelaciones, garantías y reembolsos)' : 'políticas de cambios, devoluciones, cancelaciones, garantías y reembolsos';
-    var R = inst
-      ? ['Cancelas sin costo antes del envío, con reembolso total.', 'Puedes devolver bandas sin uso en 15 días naturales (cargo por reposición del 15 %).', 'Si llega con defecto, avisas en 7 días naturales y la reponemos o te devolvemos el precio.', 'Garantía de 12 meses contra defectos de fabricación.']
-      : ['Cancelas sin costo antes del envío, con reembolso total.', 'Tienes 5 días hábiles después de la entrega para arrepentirte de la compra.', 'Si llega con defecto, avisas en 7 días naturales y la reponemos o te devolvemos el precio.', 'Garantía de 12 meses contra defectos de fabricación.'];
-    var ul = $('resumenPol'); ul.textContent = '';
-    R.forEach(function (t) { var li = document.createElement('li'); li.textContent = '✓ ' + t; ul.appendChild(li); });
+    $('lPol').textContent = inst ? 'políticas para instituciones' : 'políticas para consumidores';
 
     $('bands').value = S.bands;
     $('licenses').value = S.lic;
@@ -130,7 +125,7 @@
     if (!S.bands && !lic) return msg('Elige al menos una banda o una licencia.');
     if (!token && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('email').value.trim())) return msg('Escribe un correo electrónico válido.');
     if (!$('terms').checked) { $('pagar').disabled = true; return msg('Para continuar, acepta los términos, el aviso de privacidad y las políticas.'); }
-    var btn = $('pagar'); btn.disabled = true; btn.textContent = 'Abriendo pago seguro…';
+    var btn = $('pagar'); btn.disabled = true; btn.textContent = 'Procesando…';
     var headers = { 'Content-Type': 'application/json' };
     if (token) headers.Authorization = 'Bearer ' + token;
     fetch('/shop/checkout', {
@@ -141,6 +136,6 @@
         if (!x.ok || !x.j.url) throw new Error(x.j.error || 'No se pudo abrir la página de pago.');
         window.location.href = x.j.url;
       })
-      .catch(function (e) { msg(e.message); btn.disabled = false; btn.textContent = 'Continuar al pago seguro'; });
+      .catch(function (e) { msg(e.message); btn.disabled = false; btn.textContent = 'Pagar'; });
   });
 })();

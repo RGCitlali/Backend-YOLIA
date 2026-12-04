@@ -1,39 +1,319 @@
-## privacidad|Aviso de Privacidad Integral
+# privacidad|Aviso de privacidad
 
-Los ciudadanos que operan bajo la marca YOLIA (en adelante YOLIA), con domicilio en San Ciro de Acosta–Rioverde 165, colonia María del Rosario, código postal 79610, Rioverde, San Luis Potosí, son los responsables del tratamiento de los datos personales que usted proporcione cuando contrata directamente con YOLIA, crea su cuenta, compra o usa los servicios para fines propios. Cuando una institución (por ejemplo, un hospital, una casa de día o una residencia) lo registre como paciente o usuario, esa institución es la responsable de sus datos de salud y de su aviso de privacidad, y YOLIA los trata únicamente como encargado, por cuenta y conforme a las instrucciones de la institución. Usted puede ejercer sus derechos ante la institución o ante YOLIA, que remitirá su solicitud, en yolia_contacto@gmail.com y en el teléfono 487 166 3214.
+> Última actualización: 3 de diciembre de 2026.
 
-Los datos personales que YOLIA puede tratar son los de identificación y contacto (nombre, correo electrónico, teléfono, domicilio de envío, fecha de nacimiento, fotografía de perfil y rol dentro de la aplicación), los datos de acceso (contraseña almacenada de forma cifrada, tokens de sesión, registros de accesos y dirección IP), los datos de facturación (razón social, RFC, régimen fiscal y código postal fiscal), los datos de pago (que YOLIA no almacena, pues se capturan directamente en la pasarela de pagos) y, respecto de los pacientes, datos personales sensibles de salud, como signos vitales, detecciones de caída, análisis de marcha, medicamentos, tomas, estudios y documentos clínicos, citas, alimentación, diagnósticos y mensajes con el asistente conversacional.
+### 1. Quién es el responsable de sus datos
 
-Los datos se tratan para las finalidades necesarias de crear y administrar su cuenta; prestar el monitoreo, las alertas, los recordatorios de medicación, las citas y las demás funciones contratadas; vincular a pacientes con familiares, cuidadores y médicos que ellos autoricen; entregar y dar garantía a las bandas; facturar y cobrar; brindar soporte; mantener la seguridad del sistema y prevenir fraudes; y cumplir obligaciones legales. Como finalidades que no son necesarias, y que usted puede rechazar en cualquier momento sin que se afecte el servicio, los datos de contacto podrán usarse para enviar información sobre novedades y mejoras, y los datos disociados, que no lo identifican, para estadísticas y mejoras del sistema; para negarse, escriba a yolia_contacto@gmail.com.
+YOLIA, empresa dedicada al desarrollo, comercialización y soporte del sistema YOLIA (banda de monitoreo y aplicación móvil), con domicilio en San Ciro de Acosta–Rioverde 165, colonia María del Rosario, código postal 79610, Rioverde, San Luis Potosí, México (en adelante, YOLIA), es la responsable del tratamiento de los datos personales que usted proporcione cuando compra, crea su cuenta o usa el sistema para fines propios.
 
-El tratamiento de datos personales sensibles requiere su consentimiento expreso y por escrito, que usted otorga al aceptar este aviso y al firmar o marcar el consentimiento específico de salud que la aplicación presenta, o que otorga por usted su representante legal cuando usted no pueda hacerlo. Usted puede revocarlo en cualquier momento, y ello podrá implicar que no se pueda continuar el servicio. YOLIA no vende sus datos ni los usa para publicidad de terceros. Solo los comparte con las personas que usted o la institución autoricen dentro de la aplicación (familiares, cuidadores y médicos vinculados), con proveedores que le prestan servicios de infraestructura, almacenamiento en la nube, mensajería, pagos y paquetería, que actúan por cuenta de YOLIA y están obligados a protegerlos, y con las autoridades cuando una ley o una orden fundada y motivada lo exija. Algunos de esos proveedores pueden estar fuera de México, y al aceptar este aviso usted consiente esas transferencias necesarias para el servicio.
+Cuando una institución (por ejemplo, un hospital, una casa de día, un asilo o una residencia) lo registre como paciente o usuario, esa institución es la responsable de sus datos de salud y de su propio aviso de privacidad, y YOLIA los trata únicamente como encargada, por cuenta y conforme a las instrucciones de la institución.
 
-Usted tiene derecho a acceder a sus datos personales y a conocer cómo se tratan, a rectificarlos cuando sean inexactos o estén incompletos, a cancelarlos cuando considere que no se requieren, y a oponerse a su tratamiento para fines específicos, además de a revocar su consentimiento, a limitar el uso o divulgación de sus datos y, en su caso, a la portabilidad. Para ejercerlos, envíe una solicitud a yolia_contacto@gmail.com con su nombre, un medio para comunicarle la respuesta, una copia de una identificación, la descripción clara de los datos y del derecho que desea ejercer, y, si actúa por otra persona, el documento que acredite su representación. YOLIA le responderá en un plazo máximo de veinte días hábiles contados desde que reciba su solicitud completa, y, si procede, hará efectivo el derecho dentro de los quince días hábiles siguientes a la respuesta, plazos que podrán ampliarse una sola vez por un periodo igual cuando las circunstancias lo justifiquen.
+- **Correo de privacidad y contacto:** yolia_contacto@gmail.com
+- **Teléfono:** 487 166 3214
 
-YOLIA conserva sus datos durante la vigencia de la relación y, después, por el tiempo que exijan las obligaciones fiscales, contractuales y legales, que en el caso de los comprobantes fiscales es de cinco años, y luego los bloquea y suprime de manera segura. Aplica medidas de seguridad administrativas, técnicas y físicas, como cifrado de las comunicaciones, control de acceso por roles, almacenamiento cifrado de contraseñas y respaldos, para proteger sus datos contra daño, pérdida, alteración, destrucción o uso, acceso o tratamiento no autorizados. Si ocurre una vulneración que afecte de forma significativa sus derechos, YOLIA se lo informará sin dilación para que pueda tomar las medidas necesarias. La aplicación puede usar tecnologías de almacenamiento local en su dispositivo para mantener su sesión y su modo sin conexión, y usted puede borrarlas en cualquier momento cerrando sesión o desinstalando la aplicación.
+### 2. Datos personales que tratamos
 
-Si considera que su derecho a la protección de datos personales ha sido lesionado por alguna conducta de YOLIA, o presume una infracción a la ley, puede acudir a la Secretaría Anticorrupción y Buen Gobierno, autoridad en la materia conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares publicada el 20 de marzo de 2025. YOLIA podrá modificar este aviso por cambios legales, de funciones o de prácticas, y publicará la versión vigente en la aplicación y en su medio de contratación electrónico, e informará los cambios sustanciales por correo electrónico o por la propia aplicación; el uso continuado después del aviso implicará que los acepta, salvo para los datos sensibles, en los que se le pedirá un nuevo consentimiento cuando el cambio lo requiera. Fecha de última actualización: ____ de ____________ de 20____.
+- **Identificación y contacto:** nombre, correo electrónico, teléfono, domicilio de envío, fecha de nacimiento, fotografía de perfil y rol dentro de la aplicación (adulto mayor, familiar, cuidador o médico).
+- **Acceso y seguridad:** contraseña (almacenada de forma cifrada e irreversible), tokens de sesión, registros de acceso y dirección IP.
+- **Facturación:** razón social, RFC, régimen fiscal y código postal fiscal, cuando usted solicita comprobante fiscal.
+- **Pago:** YOLIA no almacena los datos de su tarjeta. Se capturan directamente en la página segura del procesador de pagos.
+- **Pedidos y soporte:** productos comprados, estado y seguimiento del envío, solicitudes de cambio, devolución o garantía y comunicaciones con soporte.
 
-## terminos|Términos y Condiciones de uso, compra, venta y contratación de servicios
+### 3. Datos personales sensibles (salud)
 
-Estos términos y condiciones los ofrece YOLIA, integrada por Citlali Ragoyta Gil, Diego Armando Cuadros Martínez, Irving Otoniel Morín Medina y Ángel Fernando Gonzáles Pacheco, con RFC ____________________, domicilio en San Ciro de Acosta–Rioverde 165, colonia María del Rosario, código postal 79610, Rioverde, San Luis Potosí, correo yolia_contacto@gmail.com y teléfono 487 166 3214, a los familiares, cuidadores, pacientes y demás personas que compren las bandas o contraten directamente la aplicación para su uso personal, y a todos los usuarios de la aplicación en lo que les resulte aplicable. Las instituciones que contratan para su operación se rigen por el contrato firmado y su anexo cuarto. Al crear una cuenta, comprar o usar la aplicación usted declara que ha leído estos términos, que tiene al menos dieciocho años o cuenta con la representación legal necesaria, y que los acepta.
+Respecto de los pacientes, el sistema trata datos personales sensibles de salud: signos vitales (frecuencia cardiaca, presión arterial, temperatura, oxigenación), detecciones de caída, análisis de marcha, medicamentos y tomas, estudios y documentos clínicos, citas médicas, registro de alimentos, diagnósticos y mensajes con el asistente conversacional.
 
-La aplicación YOLIA permite monitorear a una persona adulta mayor mediante una banda electrónica y funciones de recordatorio de medicación, registro de signos vitales, detección de caídas, citas, estudios, alimentación y comunicación con familiares, cuidadores y médicos. Usted debe registrarse con información veraz y actualizada, proteger su contraseña, no compartir su cuenta y avisar de inmediato de cualquier uso no autorizado. Las cuentas de una persona adulta mayor, de familiar, de cuidador y de médico tienen permisos distintos, y quien registre a otra persona declara que cuenta con su autorización o con la representación legal necesaria. Está prohibido usar la aplicación para fines ilícitos, para vigilar a una persona sin su conocimiento, para suplantar identidades, para introducir código malicioso, para extraer datos de forma masiva o para vulnerar su seguridad.
+El tratamiento de estos datos requiere su consentimiento expreso y por escrito, que usted otorga al aceptar este aviso y al marcar o firmar el consentimiento específico de salud que la aplicación presenta, o que otorga por usted su representante legal cuando usted no pueda hacerlo. Usted puede revocarlo en cualquier momento; ello podrá implicar que ya no se pueda continuar el servicio.
 
-La banda de monitoreo y la aplicación apoyan el cuidado de la persona, pero no sustituyen la atención médica ni emiten diagnósticos o prescripciones. Sus alertas requieren que la banda esté cargada y conectada al teléfono y que el teléfono tenga internet; sin eso, la alerta no se envía. Ante cualquier síntoma o emergencia, usted debe llamar a los servicios de urgencia y consultar a un profesional de la salud, sin esperar una alerta de la aplicación. YOLIA cumple la normativa sanitaria aplicable a sus productos y puede actualizar o ajustar funciones para mejorar el servicio o cumplir la ley. Las funciones que dependen de terceros, como mensajería, nube o bases de alimentos, pueden fallar fuera del control de YOLIA. Sin conexión, la aplicación muestra la información descargada por última vez.
+### 4. Para qué usamos sus datos
 
-Los precios de las bandas y de las suscripciones se muestran en pesos mexicanos e incluyen el impuesto al valor agregado, el costo de envío cuando lo haya y todas las cargas que se cobrarán, antes de que usted confirme su compra. El pedido se perfecciona cuando YOLIA confirma el pago y envía el número de pedido a su correo. Los pagos se procesan por una pasarela de pagos de un tercero, y YOLIA no almacena los datos de su tarjeta. Las suscripciones mensuales o anuales se renuevan automáticamente al terminar cada periodo, y YOLIA le avisará por correo, con cinco días naturales de anticipación a cada renovación, el importe y la fecha del cobro; usted podrá cancelarlas en cualquier momento desde la aplicación o por correo, y la cancelación surtirá efecto de inmediato respecto de futuros cobros, conforme al artículo 76 Bis de la Ley Federal de Protección al Consumidor.
+**Finalidades necesarias** (sin ellas no podemos prestar el servicio):
 
-YOLIA es titular de la aplicación, de la banda, de su software y de sus marcas, y le concede una licencia personal, no exclusiva, intransferible y revocable de uso mientras cumpla estos términos. Usted conserva sus datos y le otorga a YOLIA la autorización necesaria para tratarlos para prestar el servicio, conforme al aviso de privacidad del anexo primero. YOLIA podrá suspender o cancelar su cuenta si incumple estos términos, si hay un uso fraudulento o si ello se requiere por ley, y usted podrá cerrarla en cualquier momento, solicitando la exportación de su información. En lo que la ley lo permita, YOLIA no será responsable de los daños indirectos o de los que se deriven de su uso contrario a estos términos, y su responsabilidad total no excederá de lo que usted haya pagado en los doce meses anteriores, salvo dolo o los casos que la ley no permita limitar, sin afectar los derechos que la ley otorga a los consumidores.
+- Crear y administrar su cuenta.
+- Prestar el monitoreo, las alertas, los recordatorios de medicación, las citas y las demás funciones contratadas.
+- Vincular al paciente con los familiares, cuidadores y médicos que él o su representante autoricen.
+- Procesar pedidos, entregar y dar garantía a las bandas.
+- Facturar, cobrar y gestionar suscripciones, renovaciones, devoluciones y reembolsos.
+- Brindar soporte y atender solicitudes y quejas.
+- Mantener la seguridad del sistema y prevenir fraudes.
+- Cumplir obligaciones legales.
 
-YOLIA podrá modificar estos términos publicando la nueva versión en la aplicación y avisando por correo con quince días naturales de anticipación a que surtan efectos, y usted podrá cancelar su cuenta si no los acepta. Las quejas y aclaraciones pueden presentarse en yolia_contacto@gmail.com, y YOLIA responderá dentro de diez días hábiles. Estos términos se rigen por las leyes mexicanas; para su interpretación las partes se someten a los tribunales competentes de Rioverde, San Luis Potosí, sin perjuicio del derecho de los consumidores de acudir a la Procuraduría Federal del Consumidor y a los tribunales de su domicilio. Fecha de última actualización: ____ de ____________ de 20____.
+**Finalidades que no son necesarias** (puede rechazarlas en cualquier momento sin que se afecte el servicio):
 
-## politicas|Políticas de cambios, devoluciones, cancelaciones, garantías y reembolsos para consumidores
+- Enviarle información sobre novedades y mejoras de YOLIA.
+- Usar datos disociados, que no lo identifican, para estadísticas y mejoras del sistema.
 
-Estas políticas se aplican a las compras y contrataciones que las personas físicas hagan directamente a YOLIA, para su uso personal, de las bandas y de las suscripciones de la aplicación, y no limitan los derechos que la Ley Federal de Protección al Consumidor les otorga. Antes del pago se informará el precio total, los cargos de envío, los plazos de entrega y estas condiciones, y después de la compra se enviará a su correo la confirmación con el número de pedido, el detalle de lo comprado y el comprobante fiscal si usted lo solicita con sus datos fiscales dentro del mes en que compró.
+Para negarse a estas finalidades, escriba a yolia_contacto@gmail.com.
 
-En las compras a distancia, por internet o por teléfono, usted podrá revocar su aceptación y devolver la banda sin necesidad de justificar su decisión dentro de los cinco días hábiles siguientes a la entrega, avisando por escrito a yolia_contacto@gmail.com, y devolviéndola sin uso o con signos mínimos de uso, completa y con su empaque, accesorios y comprobante. YOLIA recogerá la banda o le indicará el envío, y le devolverá el precio pagado en un plazo máximo de quince días hábiles desde que reciba la banda, y los costos de devolución por revocación estarán a cargo del consumidor, salvo cuando el producto llegue con defecto, daño o error. Las suscripciones iniciadas se podrán cancelar en cualquier momento, y la cancelación surte efecto para los cobros futuros; el periodo ya pagado y utilizado no se reembolsa, salvo cobros duplicados, no autorizados o posteriores a la cancelación.
+### 5. Con quién compartimos sus datos
 
-Si la banda llega defectuosa, dañada, incompleta o distinta de lo pedido, usted deberá avisar dentro de los siete días naturales siguientes a la entrega, con fotografías y el número de pedido, y YOLIA, a su elección, la repondrá, la reparará sin costo o le devolverá el precio, cubriendo los gastos de envío. La banda tiene una garantía de ________ meses contra defectos de fabricación y de materiales, durante la cual YOLIA repara o repone sin costo, y la garantía no cubre golpes, humedad más allá de lo indicado, uso de accesorios no autorizados, apertura o reparación por terceros, desgaste normal ni daños por uso contrario al manual. Para hacerla efectiva, escriba a yolia_contacto@gmail.com con el número de serie y la descripción del defecto, y YOLIA confirmará la recepción en dos días hábiles y resolverá en un máximo de cinco días hábiles, atendiendo también las garantías legales por vicios ocultos.
+YOLIA no vende sus datos ni los usa para publicidad de terceros. Solo los comparte con:
 
-Los reembolsos se harán al mismo medio de pago con el que usted pagó, a través de la pasarela o por transferencia a una cuenta de su titularidad, dentro de los quince días hábiles siguientes a la aprobación de la devolución o a la recepción del producto, sin descontar comisiones cuando el motivo sea un error, defecto, cancelación atribuible a YOLIA o cobro indebido. Antes del envío, usted puede cancelar su pedido sin costo, y YOLIA le devolverá el total pagado. Los pedidos pendientes de pago se cancelan automáticamente al vencer la referencia o la CLABE sin generar cargo. Para cambios por talla o por preferencia, la banda debe estar sin uso y dentro de los quince días naturales siguientes a la entrega, y el costo del envío del cambio correrá por cuenta del consumidor. Si no queda satisfecho con la respuesta de YOLIA, puede presentar su queja ante la Procuraduría Federal del Consumidor.
+- **Las personas que usted o la institución autoricen** dentro de la aplicación (familiares, cuidadores y médicos vinculados).
+- **Proveedores de servicios** de infraestructura y almacenamiento en la nube, mensajería y correo electrónico, procesamiento de pagos y paquetería, que actúan por cuenta de YOLIA y están obligados a proteger los datos.
+- **Autoridades**, cuando una ley o una orden fundada y motivada lo exija.
+
+Algunos de esos proveedores pueden estar fuera de México. Al aceptar este aviso usted consiente esas transferencias, que son necesarias para prestar el servicio.
+
+### 6. Sus derechos y cómo ejercerlos
+
+Usted tiene derecho a **acceder** a sus datos y conocer cómo se tratan, a **rectificarlos** cuando sean inexactos o estén incompletos, a **cancelarlos** cuando considere que no se requieren, y a **oponerse** a su tratamiento para fines específicos. También puede **revocar su consentimiento**, **limitar el uso o divulgación** de sus datos y, en su caso, solicitar su **portabilidad**.
+
+Para ejercerlos, envíe una solicitud a yolia_contacto@gmail.com que incluya:
+
+- Su nombre y un medio para comunicarle la respuesta.
+- Copia de una identificación oficial.
+- La descripción clara de los datos y del derecho que desea ejercer.
+- Si actúa por otra persona, el documento que acredite su representación.
+
+**Plazos:** YOLIA le responderá en un máximo de veinte días hábiles desde que reciba su solicitud completa y, si procede, hará efectivo el derecho dentro de los quince días hábiles siguientes a la respuesta. Estos plazos podrán ampliarse una sola vez por un periodo igual cuando las circunstancias lo justifiquen.
+
+### 7. Cuánto tiempo conservamos sus datos
+
+YOLIA conserva sus datos durante la vigencia de la relación y, después, por el tiempo que exijan las obligaciones fiscales, contractuales y legales (en el caso de los comprobantes fiscales, cinco años). Concluido ese periodo, los bloquea y los suprime de manera segura.
+
+### 8. Cómo protegemos sus datos
+
+YOLIA aplica medidas de seguridad administrativas, técnicas y físicas: cifrado de las comunicaciones, control de acceso por roles, almacenamiento cifrado de contraseñas, sesiones con vencimiento, registro de accesos y respaldos. Con ellas protege los datos contra daño, pérdida, alteración, destrucción o uso, acceso o tratamiento no autorizados.
+
+Si ocurre una vulneración que afecte de forma significativa sus derechos, YOLIA se lo informará sin dilación para que pueda tomar las medidas necesarias.
+
+### 9. Personas menores o en situación de vulnerabilidad
+
+Para crear una cuenta o comprar se requiere tener al menos dieciocho años. Cuando el paciente sea una persona que no pueda otorgar su consentimiento por sí misma, este lo otorgará su representante legal, quien declara contar con esa representación. YOLIA no recaba intencionalmente datos de menores de edad sin la autorización de quien ejerza la patria potestad o la tutela.
+
+### 10. Tecnologías de almacenamiento local
+
+La aplicación y el sitio pueden usar almacenamiento local en su dispositivo o navegador para mantener su sesión y el modo sin conexión. Usted puede borrarlo en cualquier momento cerrando sesión, limpiando los datos del navegador o desinstalando la aplicación. YOLIA no usa estas tecnologías para publicidad de terceros.
+
+### 11. Autoridad en materia de datos personales
+
+Si considera que su derecho a la protección de datos personales ha sido lesionado por alguna conducta de YOLIA, o presume una infracción a la ley, puede acudir a la Secretaría Anticorrupción y Buen Gobierno, autoridad en la materia conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares publicada el 20 de marzo de 2025.
+
+### 12. Cambios a este aviso
+
+YOLIA podrá modificar este aviso por cambios legales, de funciones o de prácticas. Publicará la versión vigente en la aplicación y en este sitio, e informará los cambios sustanciales por correo electrónico o dentro de la aplicación. El uso continuado después del aviso implicará que usted los acepta, salvo para los datos sensibles, en los que se le pedirá un nuevo consentimiento cuando el cambio lo requiera.
+
+# terminos|Términos y condiciones
+
+> Última actualización: 3 de diciembre de 2026. Versión 2026-12-03.
+
+### 1. Quién ofrece estos términos y a quién se aplican
+
+Estos términos los ofrece YOLIA, empresa con domicilio en San Ciro de Acosta–Rioverde 165, colonia María del Rosario, código postal 79610, Rioverde, San Luis Potosí, México, correo yolia_contacto@gmail.com y teléfono 487 166 3214 (en adelante, YOLIA). Se aplican a los familiares, cuidadores, pacientes y demás personas que compren la banda de monitoreo o contraten directamente la aplicación para uso personal, y a todos los usuarios de la aplicación en lo que les resulte aplicable.
+
+Las instituciones que contratan para su operación se rigen por su contrato firmado y por las políticas para instituciones de esta misma página. Los datos fiscales de YOLIA constan en cada comprobante fiscal que se emite.
+
+### 2. Aceptación y requisitos
+
+Al crear una cuenta, comprar o usar la aplicación, usted declara que ha leído estos términos, que tiene al menos dieciocho años o cuenta con la representación legal necesaria, y que los acepta. En la compra en línea, la aceptación se realiza marcando la casilla correspondiente antes del pago; sin ella no es posible continuar. YOLIA guarda la fecha y la versión de los términos que usted aceptó.
+
+### 3. Qué es YOLIA y cómo usarlo
+
+YOLIA permite apoyar el cuidado de una persona adulta mayor mediante una banda electrónica y una aplicación móvil con funciones de monitoreo de signos vitales, detección de caídas, recordatorios de medicación, citas, estudios, alimentación y comunicación con familiares, cuidadores y médicos.
+
+- Regístrese con información veraz y actualizada.
+- Proteja su contraseña, no comparta su cuenta y avise de inmediato de cualquier uso no autorizado.
+- Las cuentas de adulto mayor, familiar, cuidador y médico tienen permisos distintos.
+- Quien registre a otra persona declara que cuenta con su autorización o con la representación legal necesaria.
+
+### 4. Usos prohibidos
+
+- Usar la aplicación con fines ilícitos.
+- Vigilar a una persona sin su conocimiento o consentimiento.
+- Suplantar identidades.
+- Introducir código malicioso o intentar vulnerar la seguridad del sistema.
+- Extraer datos de forma masiva.
+- Copiar, descompilar, revender o sublicenciar la aplicación.
+
+### 5. El sistema no sustituye la atención médica
+
+La banda y la aplicación apoyan el cuidado de la persona, pero **no sustituyen la atención médica ni emiten diagnósticos o prescripciones**. Sus alertas requieren que la banda esté cargada y conectada al teléfono y que el teléfono tenga internet; sin esas condiciones, la alerta no se envía.
+
+Ante cualquier síntoma o emergencia, llame a los servicios de urgencia y consulte a un profesional de la salud, sin esperar una alerta de la aplicación. Las mediciones pueden variar por el ajuste de la banda o por movimiento extremo, dentro de los márgenes de tolerancia indicados en la documentación del producto.
+
+### 6. Compra, precios, pago y entrega
+
+- **Precios:** se muestran en pesos mexicanos (MXN), con impuestos incluidos, junto con el costo de envío cuando lo haya y todos los cargos que se cobrarán, antes de que usted confirme su compra.
+- **Pago:** se procesa en la página segura de un tercero (Stripe). YOLIA no recibe ni almacena los datos de su tarjeta.
+- **Confirmación:** el pedido se perfecciona cuando YOLIA confirma el pago y envía el número de pedido a su correo electrónico.
+- **Pedidos sin pago:** si el pago no se completa, el pedido se cancela automáticamente sin generar cargo.
+- **Envío y entrega:** se realizan al domicilio que usted indique. Los plazos estimados se informan al comprar y en el aviso de envío con número de guía.
+- **Factura:** puede solicitar su comprobante fiscal proporcionando sus datos fiscales dentro del mes en que compró.
+
+### 7. Suscripciones y renovación automática
+
+- Las suscripciones mensuales o anuales se renuevan automáticamente al terminar cada periodo, al mismo precio informado al contratar, salvo aviso previo de cambio.
+- YOLIA le avisa por correo, con al menos cinco días naturales de anticipación a cada renovación, el importe y la fecha del cobro.
+- Usted puede cancelar en cualquier momento desde su cuenta o por correo; la cancelación evita cobros futuros y conserva el acceso hasta el final del periodo ya pagado, conforme al artículo 76 Bis de la Ley Federal de Protección al Consumidor.
+- Los cambios, devoluciones y reembolsos se rigen por las políticas de esta página.
+
+### 8. Propiedad intelectual y licencia
+
+YOLIA es titular de la aplicación, de la banda, de su software, de su documentación y de sus marcas. Le concede una licencia personal, no exclusiva, intransferible y revocable de uso mientras cumpla estos términos. Usted conserva la titularidad de sus datos y autoriza a YOLIA a tratarlos para prestar el servicio, conforme al aviso de privacidad.
+
+### 9. Suspensión y cierre de cuenta
+
+YOLIA podrá suspender o cancelar una cuenta si se incumplen estos términos, si hay uso fraudulento o si la ley lo requiere, notificándolo por correo cuando sea posible. Usted puede cerrar su cuenta en cualquier momento y solicitar la exportación de su información.
+
+### 10. Disponibilidad y servicios de terceros
+
+YOLIA procura mantener el servicio disponible, pero pueden existir interrupciones por mantenimiento o por causas ajenas a su control, y las funciones que dependen de terceros (mensajería, nube, correo, bases de alimentos) pueden fallar. Los mantenimientos programados se avisarán con anticipación cuando sea posible. Sin conexión, la aplicación muestra la información descargada por última vez.
+
+### 11. Limitación de responsabilidad
+
+En lo que la ley permita, YOLIA no es responsable de los daños indirectos ni de los que se deriven de un uso contrario a estos términos, y su responsabilidad total no excederá de lo que usted haya pagado en los doce meses anteriores. Esta limitación no aplica en caso de dolo ni en los casos que la ley no permita limitar, y no afecta los derechos que la ley otorga a los consumidores.
+
+### 12. Cambios a estos términos
+
+YOLIA podrá modificar estos términos publicando la nueva versión en este sitio y en la aplicación, y avisando por correo con quince días naturales de anticipación a que surtan efectos. Si no está de acuerdo, puede cancelar su cuenta y sus suscripciones antes de esa fecha.
+
+### 13. Quejas y aclaraciones
+
+Puede presentar sus quejas y aclaraciones en yolia_contacto@gmail.com o al 487 166 3214. YOLIA confirmará la recepción y responderá dentro de diez días hábiles. Si no queda satisfecho con la respuesta, puede acudir a la Procuraduría Federal del Consumidor (PROFECO).
+
+### 14. Ley aplicable y jurisdicción
+
+Estos términos se rigen por las leyes mexicanas. Para su interpretación y cumplimiento, las partes se someten a los tribunales competentes de Rioverde, San Luis Potosí, sin perjuicio del derecho de los consumidores de acudir a la Procuraduría Federal del Consumidor y a los tribunales de su domicilio.
+
+# consumidores|Políticas para consumidores
+
+Estas políticas se aplican a las compras y contrataciones que las personas físicas hagan directamente a YOLIA, para su uso personal, de las bandas de monitoreo y de las suscripciones de la aplicación. No limitan los derechos que la Ley Federal de Protección al Consumidor y demás leyes aplicables les otorgan. Si alguna disposición de estas políticas fuera menos favorable que la ley, prevalece la ley.
+
+## Resumen de plazos
+
+- **Cancelar antes del envío:** en cualquier momento, con reembolso total.
+- **Arrepentimiento de la compra (revocación):** 5 días hábiles después de la entrega.
+- **Producto defectuoso, dañado, incompleto o distinto:** 7 días naturales después de la entrega para avisar.
+- **Cambio por preferencia:** 15 días naturales después de la entrega, con la banda sin uso.
+- **Garantía contra defectos:** 12 meses desde la entrega.
+- **Reembolso:** máximo 15 días hábiles desde la aprobación de la devolución o la recepción del producto.
+- **Suscripciones:** se cancelan en cualquier momento; el aviso de renovación llega con al menos 5 días naturales de anticipación.
+
+## Antes y después de comprar
+
+- Antes del pago se informa el precio total, los cargos de envío, los plazos de entrega y estas condiciones.
+- Después del pago se envía a su correo la confirmación con el número de pedido y el detalle de lo comprado.
+- Cuando el pedido se envía, se le avisa por correo con el número de guía.
+- Puede solicitar su comprobante fiscal con sus datos fiscales dentro del mes en que compró.
+
+## Cambios
+
+- **Por defecto, daño, faltante o error:** YOLIA, a su elección, repone la banda, la repara sin costo o devuelve el precio. El envío corre por cuenta de YOLIA.
+- **Por preferencia:** puede solicitarlo dentro de los 15 días naturales siguientes a la entrega, con la banda sin uso, completa y con su empaque, accesorios y comprobante, sujeto a disponibilidad. El costo del envío del cambio corre por cuenta del consumidor.
+- **Cómo pedirlo:** escriba a yolia_contacto@gmail.com con su número de pedido y el motivo.
+
+## Devoluciones
+
+- **Revocación (arrepentimiento):** en las compras a distancia, por internet o teléfono, puede devolver la banda sin necesidad de justificar su decisión dentro de los 5 días hábiles siguientes a la entrega, avisando por escrito a yolia_contacto@gmail.com.
+- **Estado del producto:** sin uso o con signos mínimos de uso, completa, con su empaque, accesorios y comprobante.
+- **Costos:** los costos de devolución por revocación corren por cuenta del consumidor, salvo que el producto haya llegado con defecto, daño o error.
+- **Efectos:** la revocación del pedido cancela también la suscripción que se hubiera contratado en la misma compra.
+- **Por defecto, daño, faltante o error:** avise dentro de los 7 días naturales siguientes a la entrega, con fotografías y el número de pedido. YOLIA cubre el envío de la devolución.
+- **Cómo proceder:** YOLIA le confirma por correo la autorización de la devolución y le indica cómo enviar o entregar la banda. No devuelva el producto sin esa confirmación.
+- **No aplican devoluciones** a bandas con daño por mal uso, golpes, líquidos fuera de lo indicado en el manual, apertura o reparación por terceros, o faltantes de accesorios no atribuibles a YOLIA, sin perjuicio de la garantía y de los derechos legales del consumidor.
+
+## Cancelaciones
+
+- **Pedido antes del envío:** puede cancelarlo sin costo en cualquier momento antes de que se envíe. YOLIA reembolsa el total pagado y cancela la suscripción incluida, si la hubiera.
+- **Pedido ya enviado:** puede rechazar la entrega o aplicar la política de devoluciones.
+- **Pedidos pendientes de pago:** se cancelan automáticamente al vencer el tiempo de pago, sin generar cargo.
+- **Suscripción premium:** puede cancelarla en cualquier momento desde su cuenta o por correo. No se hacen nuevos cobros y conserva el acceso hasta el final del periodo ya pagado.
+- **Aviso de renovación:** YOLIA le informa por correo, con al menos 5 días naturales de anticipación, el importe y la fecha de cada renovación.
+- **Cobros indebidos:** los cobros duplicados, no autorizados o posteriores a la cancelación se devuelven por completo.
+
+## Garantías
+
+- **Garantía de la banda:** 12 meses desde la entrega contra defectos de fabricación y de materiales. Durante ese plazo YOLIA repara o repone sin costo, o devuelve el precio, con envío incluido.
+- **Banda repuesta:** tiene garantía por el plazo restante o por 3 meses, el que sea mayor.
+- **Garantías legales:** esta garantía no afecta los derechos del consumidor por vicios ocultos ni los demás que otorga la ley.
+- **La garantía no cubre:** golpes o caídas severas, inmersión fuera de lo indicado en el manual, cargadores o accesorios no autorizados, apertura o reparación por terceros, modificación del firmware, desgaste normal de la correa y la batería, ni mediciones inexactas por mal ajuste dentro de los márgenes de tolerancia indicados.
+- **Cómo hacerla efectiva:** escriba a yolia_contacto@gmail.com con el número de serie, la fecha de entrega, la descripción del defecto y fotografías.
+- **Tiempos de atención:** YOLIA confirma la recepción en 2 días hábiles y resuelve en un máximo de 5 días hábiles.
+
+## Reembolsos
+
+- **Medio:** al mismo medio de pago con el que se pagó, mediante el procesador de pagos o, cuando no sea posible, por transferencia a una cuenta de su titularidad.
+- **Plazo:** máximo 15 días hábiles desde la aprobación de la devolución o desde la recepción del producto. Su banco puede tardar días adicionales en reflejarlo.
+- **Monto en revocación:** el precio pagado, incluido el envío de ida.
+- **Monto por defecto o error:** el precio del producto, sin descontar comisiones.
+- **Monto por cancelación antes del envío:** el total pagado.
+- **Suscripciones:** el periodo ya iniciado y utilizado no se reembolsa, salvo cobros duplicados, no autorizados o posteriores a la cancelación.
+- **Notificación:** YOLIA le envía un correo cuando el reembolso se procesa.
+
+## Cómo hacer una solicitud y dar seguimiento
+
+- **Paso 1:** escriba a yolia_contacto@gmail.com con el asunto "Cambio, devolución, garantía o cancelación" e incluya su número de pedido.
+- **Paso 2:** YOLIA confirma la recepción en 2 días hábiles y le indica el procedimiento.
+- **Paso 3:** si procede el envío de la banda, recibe las instrucciones por correo.
+- **Paso 4:** YOLIA revisa el producto a su recepción y le avisa el resultado.
+- **Paso 5:** se procesa el reembolso, el cambio o la reparación en los plazos de esta política.
+- **Quejas:** si no queda satisfecho, puede presentar su queja ante la Procuraduría Federal del Consumidor (PROFECO).
+
+# instituciones|Políticas para instituciones
+
+Estas políticas se aplican a hospitales, centros de día, asilos, residencias, clínicas y demás instituciones que adquieren bandas y licencias para su operación, ya sea mediante compra en línea o mediante cotización formal. Las instituciones con contrato firmado se rigen además por ese contrato, que prevalece en caso de diferencia.
+
+## Cotización y orden de compra
+
+- Cada cotización indica la cantidad de bandas y licencias, el precio unitario sin impuestos, el impuesto al valor agregado, el costo y plazo de envío, la vigencia de la propuesta, la forma de pago y la garantía.
+- La orden de compra firmada por el representante o por el administrador institucional, con sus facultades acreditadas, perfecciona el pedido; desde entonces solo puede modificarse por acuerdo escrito.
+- Las cotizaciones tienen vigencia de 30 días naturales, salvo que indiquen otra.
+- **Compra en línea:** al pagar con tarjeta, la institución captura sus datos fiscales en la página segura de pago y acepta estos términos mediante la casilla correspondiente.
+- **Volumen:** para precios por volumen, licencias personalizadas o paquetes por suscripción, escriba a yolia_contacto@gmail.com.
+
+## Facturación y pago
+
+- YOLIA emite el comprobante fiscal digital de cada pago dentro de los plazos legales, con los datos fiscales y la constancia de situación fiscal que la institución proporcione.
+- Los pagos pueden hacerse con tarjeta mediante el procesador de pagos o, en cotizaciones formales, por transferencia, según la orden de compra.
+- Los datos de tarjeta no son recibidos ni almacenados por YOLIA.
+
+## Cambios
+
+- **Por defecto, daño, faltante o error:** YOLIA, a elección de la institución, repone, repara sin costo o devuelve el precio. El envío de la devolución y de la pieza de reemplazo corre por cuenta de YOLIA.
+- **Reasignación de bandas:** una banda puede usarse con distintos pacientes de la institución, siempre que se respeten las instrucciones de limpieza y se registre el cambio de paciente en la aplicación.
+- **Reasignación de licencias:** una licencia puede reasignarse sin costo a otro paciente al dar de baja al anterior.
+
+## Devoluciones
+
+- **Bandas sin uso:** puede devolverlas con su empaque original dentro de los 15 días naturales posteriores a la entrega.
+- **Cargo por reposición:** YOLIA retiene el 15 % del precio de las bandas devueltas, salvo que la devolución se deba a un defecto, error o daño.
+- **Por defecto, daño, faltante o error:** notifique dentro de los 7 días naturales posteriores a la entrega, con fotografías y número de pedido.
+- **Daños de transporte:** YOLIA apoya el reclamo a la paquetería, sin que la institución deba esperar el resultado para recibir su reposición.
+- **Autorización:** no envíe bandas sin la confirmación escrita de YOLIA.
+- **Suscripción:** la devolución de bandas no cancela las licencias contratadas; estas se cancelan por separado.
+
+## Cancelaciones
+
+- **Pedido en línea antes del envío:** cancelación sin costo, con reembolso total.
+- **Pedido por cotización formal o personalizado:** puede cancelarse antes del envío con aviso escrito; YOLIA reembolsa el anticipo menos los costos no recuperables que acredite (materiales ya comprados o personalizaciones realizadas), que no excederán del 10 % del valor del pedido.
+- **Pedido ya enviado:** puede rechazarse la entrega o aplicarse la política de devoluciones.
+- **Pedidos pendientes de pago:** se cancelan automáticamente al vencer la referencia o el plazo de pago, sin cargo.
+- **Licencias y suscripciones:** la baja de un paciente surte efecto en el siguiente periodo de facturación. Las suscripciones se cancelan al final del periodo ya pagado y se evita el siguiente cobro.
+- **Aviso de renovación:** se informa por correo con al menos 5 días naturales de anticipación.
+- **Contrato firmado:** la terminación del contrato y la devolución proporcional de licencias anuales se rigen por la cláusula vigésima del contrato.
+
+## Garantías
+
+- **Garantía de las bandas:** 12 meses desde la entrega contra defectos de fabricación y de materiales; la garantía del software es la de la documentación del producto durante la vigencia del servicio.
+- **Cobertura:** reparación o reposición sin costo, o devolución del precio, con envío incluido. La banda repuesta tiene garantía por el plazo restante o por 3 meses, el que sea mayor.
+- **La garantía no cubre:** golpes o caídas severas, inmersión fuera de lo indicado, cargadores no autorizados, apertura o reparación por terceros, modificación del firmware, desgaste normal de correa y batería, ni alertas no enviadas por falta de carga o conexión de la banda o del teléfono.
+- **Cómo hacerla efectiva:** escriba a yolia_contacto@gmail.com con el número de serie, la fecha de entrega, el defecto y fotografías o descripción.
+- **Tiempos de atención:** YOLIA confirma la recepción en 2 días hábiles y resuelve su procedencia en un máximo de 5 días hábiles.
+- **Vicios ocultos:** la acción por vicios ocultos se ejerce conforme al Código de Comercio.
+
+## Reembolsos
+
+- **Medio:** al mismo método de pago (procesador de pagos) o por transferencia SPEI a la cuenta de la que provino el pago o a la que la institución acredite como suya.
+- **Plazo:** máximo 15 días hábiles desde la aprobación de la devolución o la recepción del producto.
+- **Comprobante:** YOLIA emite el comprobante fiscal de egreso correspondiente.
+- **Comisiones:** la comisión del procesador de pagos no se descuenta cuando el reembolso se deba a un error, defecto, cancelación atribuible a YOLIA o cobro indebido.
+- **Por devolución sin uso:** se reembolsa el precio de las bandas menos el cargo por reposición del 15 %.
+- **Cobros duplicados o no autorizados:** se devuelven en su totalidad.
+- **Mensualidades:** no son reembolsables por periodos ya iniciados, salvo cobros duplicados, posteriores a una cancelación o no autorizados.
+
+## Cómo hacer una solicitud y resolver diferencias
+
+- **Solicitudes:** escriba a yolia_contacto@gmail.com con número de pedido, número de serie cuando aplique y descripción del caso. YOLIA confirma la recepción en 2 días hábiles.
+- **Diferencias:** primero se buscará una solución directa entre las partes; en lo no previsto se estará a las condiciones de la compra o al contrato firmado, y a las leyes mexicanas aplicables.
+- **Jurisdicción:** tribunales competentes de Rioverde, San Luis Potosí, sin perjuicio de las competencias que la ley no permita renunciar.

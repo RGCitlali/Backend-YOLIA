@@ -147,6 +147,7 @@ async function createCheckout(req, res) {
     if (bands > 0) params.shipping_address_collection = { allowed_countries: ['MX'] };
     if (type === 'institucion') params.tax_id_collection = { enabled: true };
     if (mode === 'payment') {
+      params.submit_type = 'pay';
       params.customer_creation = 'always';
       params.invoice_creation = { enabled: true, invoice_data: { metadata: meta } };
       params.payment_intent_data = { metadata: meta, description: `Compra YOLIA #${orderId}` };
